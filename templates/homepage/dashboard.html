@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard – eSewa Clone{% endblock %}
+
+{% block content %}
+<div class="card">
+  <h1>Dashboard</h1>
+  <p>Hello, {{ user.username }}!</p>
+  <p>Balance: <strong>???</strong> (coming soon)</p>
+  <form method="post" action="{% url 'logout' %}" style="display:inline">
+      {% csrf_token %}
+      <button type="submit">Log Out</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome – eSewa Clone{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Welcome!</h1>
+    <p>You're not logged in.</p>
+    <div id="auth-container">
+        <a href="/accounts/login/" hx-get="/accounts/login/" hx-target="#auth-container">Log In</a> |
+        <a href="/signup/" hx-get="/signup/" hx-target="#auth-container">Sign Up</a>
+    </div>
+</div>
+{% endblock %}

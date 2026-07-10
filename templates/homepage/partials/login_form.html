@@ -1,0 +1,9 @@
+<div id="auth-partial">
+    <h2>Log In</h2>
+    <form method="post" hx-post="/accounts/login/" hx-target="#auth-partial" hx-push-url="true">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Log In</button>
+    </form>
+    <a href="/signup/" hx-get="/signup/" hx-target="#auth-partial">Sign Up</a>
+</div>
